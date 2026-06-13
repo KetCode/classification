@@ -1,0 +1,1 @@
+to run: node classify.js to LLM classify all images from embbeddings.json with Gemini model and report the accuracy.

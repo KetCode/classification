@@ -1,0 +1,5 @@
+node_modules/
+train/
+embeddings/
+embeddings.json
+train.zip

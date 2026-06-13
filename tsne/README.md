@@ -1,0 +1,1 @@
+to run: node tsne.js, this script generates tsne_output.csv, a 2D projection of the image embeddings using t-SNE. The output can be visualized as a scatter plot to help determine whether the embedding model has learned meaningful representations, with similar images expected to cluster together. website to visualize: https://chart-studio.plotly.com/create/#
